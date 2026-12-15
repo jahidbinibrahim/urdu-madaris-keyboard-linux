@@ -1,0 +1,55 @@
+// Urdu Madaris Keyboard — transcribed from supplied Layout01.dll (MSKLC 1.4).
+partial alphanumeric_keys
+xkb_symbols "madaris" {
+    include "us(basic)"
+    name[Group1] = "Urdu (MadarisWeb)";
+
+    key <AE01> { [ U06F1, exclam, 1 ] };
+    key <AE02> { [ U06F2, U0601, 2 ] };
+    key <AE03> { [ U06F3, bracketleft, 3 ] };
+    key <AE04> { [ U06F4, bracketright, 4 ] };
+    key <AE05> { [ U06F5, U0653, 5 ] };
+    key <AE06> { [ U06F6, minus, 6 ] };
+    key <AE07> { [ U06F7, U0621, 7 ] };
+    key <AE08> { [ U06F8, U0627, 8 ] };
+    key <AE09> { [ U06F9, parenright, 9 ] };
+    key <AE10> { [ U06F0, parenleft, 0 ] };
+    key <AE11> { [ equal, UFDFA, U0603 ] };
+    key <AE12> { [ U0612, plus, U0600 ] };
+    key <AD01> { [ U0636, U064E, U066A ] };
+    key <AD02> { [ U0635, U064B, U06D6 ] };
+    key <AD03> { [ U062B, U064F, U060F ] };
+    key <AD04> { [ U0642, U064C, NoSymbol ] };
+    key <AD05> { [ U0641, NoSymbol, U06C3 ] };
+    key <AD06> { [ U063A, U0673, U06D3 ] };
+    key <AD07> { [ U0639, U0657, U06C2 ] };
+    key <AD08> { [ U06C1, U06BE, U06E7 ] };
+    key <AD09> { [ U062E, x, NoSymbol ] };
+    key <AD10> { [ U062D, U061B, NoSymbol ] };
+    key <AD11> { [ U062C, U0686, U200C ] };
+    key <AD12> { [ U062F, U0688, U200D ] };
+    key <AC01> { [ U0634, U0650, NoSymbol ] };
+    key <AC02> { [ U0633, U064D, UFDF5 ] };
+    key <AC03> { [ U06CC, U06D2, NoSymbol ] };
+    key <AC04> { [ U0628, U067E, NoSymbol ] };
+    key <AC05> { [ U0644, NoSymbol, NoSymbol ] };
+    key <AC06> { [ U0627, U0672, U06C2 ] };
+    key <AC07> { [ U062A, U0679, U06DA ] };
+    key <AC08> { [ U0646, U06BA, NoSymbol ] };
+    key <AC09> { [ U0645, U060C, U06D9 ] };
+    key <AC10> { [ U06A9, U06AF, NoSymbol ] };
+    key <AC11> { [ U0637, colon, NoSymbol ] };
+    key <AB01> { [ U0626, NoSymbol, NoSymbol ] };
+    key <AB02> { [ U0654, U0652, U06E9 ] };
+    key <AB03> { [ U0624, slash, UFDF0 ] };
+    key <AB04> { [ U0631, U0691, NoSymbol ] };
+    key <AB05> { [ NoSymbol, NoSymbol, UFDFD ] };
+    key <AB06> { [ U064A, U0622, U06E8 ] };
+    key <AB07> { [ U06C3, U2018, U06E2 ] };
+    key <AB08> { [ U0648, U2019, NoSymbol ] };
+    key <AB09> { [ U0632, UFDF2, period ] };
+    key <AB10> { [ U0638, U061F, U0640 ] };
+    key <SPCE> { [ space, space, NoSymbol ] };
+
+    // Right Alt selects level 3 via the lv3:ralt_switch XKB option.
+};

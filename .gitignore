@@ -1,0 +1,7 @@
+*.deb
+*.msi
+*.dll
+*.exe
+*.backup
+*~
+.DS_Store
